@@ -1,8 +1,6 @@
 #### [🔙 Home](home)
 
-# Development Environment
-
-## Features
+# Features
 - 🔥 [Wp-CLI](https://wp-cli.org/) _**WordPress Command Line Tool**, useful to manage your WordPress site by console_
 - 🔥 [phpMyAdmin](https://www.phpmyadmin.net/) _**Database Administrator**, useful to manage your database in graphic mode_
 - 🔥 [WordMove](https://github.com/welaika/wordmove#wordmove) _Tool that lets you automatically mirror local WordPress installations and DB data back and forth from your local development machine to the remote server_
@@ -10,7 +8,7 @@
 - [MariaDB](https://mariadb.org/) _**DataBase**, same as MySQL but opensource_
 - **Change the PHP version.** _You can change with ease the PHP version_
 
-## Steps to begin with a new WP project
+# Steps to begin with a new WP project
 
 1. Pull and Build Docker Images
     - `docker-compose pull`
@@ -39,13 +37,13 @@
       - Visit `localhost` and enjoy
       > `export UID` is needed for create every WordPress file as if were you, not root user. When downloading a theme, plugin and be able to modify it with your text editor.
 
-## Using `wp-CLI`
+# Using `wp-CLI`
 
 With the docker-compose running using `export DB_PASS=YOUR_SUPER_SECURE_PASSWORD && export UID && docker-compose up` you can execute `wp-CLI` commands with: 
 
 `docker-compose exec wp_server wp plugin install woocommerce --activate`
 
-## Change PHP Version
+# Change PHP Version
 
 1. stop everything with
     - `docker-compose stop`
@@ -63,6 +61,6 @@ With the docker-compose running using `export DB_PASS=YOUR_SUPER_SECURE_PASSWORD
 5. To verify the version run
     - `docker-compose exec wp_server php --version`
 
-## Deployment Diagram
+# Deployment Diagram
 
 ![deployment diagram](https://user-images.githubusercontent.com/7026066/37238531-256ceb7e-23f6-11e8-9bcd-7054339f4a57.jpg)
