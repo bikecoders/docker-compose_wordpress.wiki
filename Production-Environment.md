@@ -43,3 +43,6 @@ You need to pass several arguments such as:
     - `export DB_PASS=YOUR_SUPER_SECURE_PASSWORD && export DOMAIN=your-domain.com && export EMAIL=email@your-domain.com && docker-compose --file docker-compose-production.yml up -d && docker-compose --file docker-compose-production.yml stop wp_phpmyadmin`
       - Visit `YOUR_DOMAIN` and enjoy
       > This will stop the phpmyadmin service for security reasons, if you want to run it just `docker-compose --file docker-compose-production.yml start wp_phpmyadmin`
+
+# Deployment Diagram
+![docker deployment diagram](https://user-images.githubusercontent.com/7026066/36067653-250b4134-0e8f-11e8-9594-8897de47b62c.jpg)
