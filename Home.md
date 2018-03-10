@@ -11,8 +11,8 @@ Have docker and docker compose installed in your machine or your server.
  - ✅ [Docker](https://docs.docker.com/install/)
  - ✅ [Docker-Compose](https://docs.docker.com/compose/install/)
 
-# Environemtns
+# Environments
 
-- Local Development
+- [Development](development-environment)
 - Production
 
