@@ -45,7 +45,8 @@ With the docker-compose running using `export DB_PASS=YOUR_SUPER_SECURE_PASSWORD
 
 # WordMove
 
-1. Configure your move file 
+1. Configure your move file
+    - The file is on `configs/wordmove/movefile.yml`
 2. Install `mysqldump` in your server
     - WHY? [Read This](https://github.com/welaika/wordmove/issues/421)
 3. Log in into the Wordmove container
