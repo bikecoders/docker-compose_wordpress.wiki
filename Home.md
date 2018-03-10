@@ -14,5 +14,6 @@ Have docker and docker compose installed in your machine or your server.
 # Environments
 
 - [Development](development-environment)
-- Production
+- [Production](Production-Environment)
+- [Change PHP Version](change-php-version)
 
