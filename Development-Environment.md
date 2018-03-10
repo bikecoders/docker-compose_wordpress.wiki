@@ -43,6 +43,16 @@ With the docker-compose running using `export DB_PASS=YOUR_SUPER_SECURE_PASSWORD
 
 `docker-compose exec wp_server wp plugin install woocommerce --activate`
 
+# WordMove
+
+1. Configure your move file 
+2. Install `mysqldump` in your server
+    - WHY? [Read This](https://github.com/welaika/wordmove/issues/421)
+3. Log in into the Wordmove container
+    - `docker-compose run --rm wordmove /bin/bash`
+4. Pull, Push what ever you want
+    - [Wordmove Documentation](https://github.com/welaika/wordmove/wiki/Usage-and-flags-explained)
+
 # Change PHP Version
 
 1. stop everything with
